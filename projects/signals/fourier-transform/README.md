@@ -19,7 +19,7 @@ The DFT is computed directly in O(N²). Magnitude values are not normalized by d
 `dft` returns complex coefficients; `magnitudes` maps them to absolute values.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_dft.py` for tests.
+Run `python examples/demo.py`; run `python tests/test_dft.py` for tests.
 
 ## Circuit Diagram
 Not applicable: this project processes a finite sequence in software.

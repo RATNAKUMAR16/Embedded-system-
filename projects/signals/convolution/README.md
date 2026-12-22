@@ -19,7 +19,7 @@ For input sequences `x` and `h`, `y[n] = sum_k x[k] h[n-k]`; the full output has
 `convolve` handles empty sequences and computes a direct O(NM) result.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_convolution.py` for tests.
+Run `python examples/demo.py`; run `python tests/test_convolution.py` for tests.
 
 ## Circuit Diagram
 Not applicable: this is a discrete-time mathematical operation.

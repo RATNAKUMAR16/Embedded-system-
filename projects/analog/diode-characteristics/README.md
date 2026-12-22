@@ -19,7 +19,7 @@ The model computes `I = Is * (exp(Vd/(n*Vt)) - 1)`. It is valid only as an ideal
 `src/diode.py` validates physical parameters and calculates current. The demo sweeps a small voltage range.
 
 ## Execution Instructions
-Run `python examples/demo.py` in this folder; `python test_diode.py` runs checks.
+Run `python examples/demo.py` in this folder; `python tests/test_diode.py` runs checks.
 
 ## Circuit Diagram
 Not applicable: this repository evaluates a mathematical component model and contains no physical circuit schematic.

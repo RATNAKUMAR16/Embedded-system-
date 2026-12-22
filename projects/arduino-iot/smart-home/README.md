@@ -19,7 +19,7 @@ Each sensor reading is compared with explicit minimum/maximum bounds. The output
 The function validates each reading and threshold pair and returns deterministic text labels.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_rules.py`.
+Run `python examples/demo.py`; run `python tests/test_rules.py`.
 
 ## Circuit Diagram
 Not applicable: this repository implements policy logic only. Do not connect this software directly to mains equipment.

@@ -19,7 +19,7 @@ For a single sinusoid of frequency `f`, the ideal Nyquist condition is `fs > 2f`
 `sample_sine` returns time/value pairs and the boolean Nyquist classification.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_sampling.py` for tests.
+Run `python examples/demo.py`; run `python tests/test_sampling.py` for tests.
 
 ## Circuit Diagram
 Not applicable: this is a signal sampling calculation, not an ADC hardware measurement.

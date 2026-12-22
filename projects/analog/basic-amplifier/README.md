@@ -19,7 +19,7 @@ The ideal gain is `1 + Rf/Rg`. The output is limited to the configured positive 
 The function validates positive resistances and ordered rails, then returns gain and clipped output.
 
 ## Execution Instructions
-Run `python examples/demo.py` in this directory; run `python test_amplifier.py` for tests.
+Run `python examples/demo.py` in this directory; run `python tests/test_amplifier.py` for tests.
 
 ## Circuit Diagram
 Conceptual non-inverting topology: `Vin -> (+) op-amp`; `Vout -> Rf -> (-)`; `(-) -> Rg -> ground`. This text is not a PCB or hardware schematic.

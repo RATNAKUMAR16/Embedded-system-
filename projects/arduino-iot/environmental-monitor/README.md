@@ -19,7 +19,7 @@ The record contains a timestamp, temperature, and relative humidity; values are 
 `make_record` returns a JSON string and rejects invalid timestamps or sensor ranges.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_record.py`.
+Run `python examples/demo.py`; run `python tests/test_record.py`.
 
 ## Circuit Diagram
 Not applicable: this code serializes provided data and does not read sensors or publish to a broker.

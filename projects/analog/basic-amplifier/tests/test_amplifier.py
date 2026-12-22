@@ -1,7 +1,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
-p = Path(__file__).parent / "src" / "amplifier.py"
+p = Path(__file__).resolve().parents[1] / "src" / "amplifier.py"
 s = importlib.util.spec_from_file_location("amplifier", p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
 class AmplifierTests(unittest.TestCase):
     def test_gain_and_clipping(self):

@@ -19,7 +19,7 @@ The teaching model uses `Ic = min(beta * Ib, Vce/Rc)`. It ignores Early effect, 
 `src/bjt.py` returns tabular `(Ib, Vce, Ic)` rows after validating the parameters.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_bjt.py` for checks.
+Run `python examples/demo.py`; run `python tests/test_bjt.py` for checks.
 
 ## Circuit Diagram
 Conceptual common-emitter test: base current `Ib` is the input, collector load `Rc` connects to a supply, and `Vce` is swept. This is a model description, not a physical test procedure.
