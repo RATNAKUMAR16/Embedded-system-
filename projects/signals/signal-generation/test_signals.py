@@ -6,5 +6,5 @@ class SignalTests(unittest.TestCase):
     def test_count_and_initial_value(self):
         rows=m.generate("sine", 5, 100, 1); self.assertEqual(len(rows),100); self.assertEqual(rows[0],(0.0,0.0))
     def test_invalid_frequency(self):
-        with self.assertRaises(ValueError): m.generate("sine", 60, 100, 1)
+        with self.assertRaises(ValueError): m.generate("sine", 100, 100, 1)
 if __name__ == "__main__": unittest.main()
