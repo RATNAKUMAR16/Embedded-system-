@@ -6,4 +6,6 @@ class RecordTests(unittest.TestCase):
     def test_record_fields(self): self.assertIn('"temperature_c": 22.5',m.make_record("t",22.5,45))
     def test_invalid_humidity(self):
         with self.assertRaises(ValueError): m.make_record("t",22,101)
+    def test_non_finite_temperature(self):
+        with self.assertRaises(ValueError): m.make_record("t",float("nan"),45)
 if __name__ == "__main__": unittest.main()
