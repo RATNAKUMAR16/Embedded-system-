@@ -1,0 +1,9 @@
+import importlib.util
+from pathlib import Path
+import unittest
+p=Path(__file__).parent/"src"/"record.py"; s=importlib.util.spec_from_file_location("record",p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)
+class RecordTests(unittest.TestCase):
+    def test_record_fields(self): self.assertIn('"temperature_c": 22.5',m.make_record("t",22.5,45))
+    def test_invalid_humidity(self):
+        with self.assertRaises(ValueError): m.make_record("t",22,101)
+if __name__ == "__main__": unittest.main()
